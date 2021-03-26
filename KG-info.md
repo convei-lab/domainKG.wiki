@@ -29,14 +29,14 @@ Graph info
 
 # Integrated KG with pivot info
 
-382732 entities
+382675 entities
 
-107 relations
+141 relations
 
 Graph info
 
 * Type: MultiDiGraph
-* Number of nodes: 382732
-* Number of edges: 1215530
-* Average in degree:   3.1759
-* Average out degree:   3.1759
+* Number of nodes: 382675
+* Number of edges: 1216088
+* Average in degree:   3.1779
+* Average out degree:   3.1779
